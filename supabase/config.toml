@@ -1,0 +1,7 @@
+project_id = "jhorhqzltcuwcfblxyjv"
+
+[functions.sora-image-to-video]
+verify_jwt = false
+
+[functions.sora-check-status]
+verify_jwt = false
